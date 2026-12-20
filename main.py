@@ -3,7 +3,7 @@
 from pathlib import Path
 import os
 
-ENTRY = "I was telling the intern how organized I am and didn't want to interrupt a good lie."
+ENTRY = "I forgot, and I respect you too much to try the excuse that worked on HR."
 
 
 def main() -> None:
